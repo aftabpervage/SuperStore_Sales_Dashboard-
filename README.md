@@ -1,7 +1,7 @@
 # Super Store Sales Dashboard
 
 ## Project Overview
-This repository contains an interactive **Power BI Dashboard** developed to analyze **Super Store sales performance**. The project demonstrates expertise in **data visualization**, **business intelligence (BI)**, and **KPI analysis**, providing actionable insights into **sales trends, profitability, customer segmentation, and regional performance**.
+This repository contains an interactive Power BI Dashboard developed to analyze Super Store sales performance. The project demonstrates expertise in data visualization, business intelligence (BI), and KPI analysis, providing actionable insights into sales trends, profitability, customer segmentation, and regional performance.
 
 ## Key Features
 - **Sales KPIs**: Track Total Sales, Orders, Profit, and Average Shipping Days  
